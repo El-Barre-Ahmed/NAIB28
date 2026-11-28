@@ -1,0 +1,1 @@
+"""NAIB Streamlit application package."""

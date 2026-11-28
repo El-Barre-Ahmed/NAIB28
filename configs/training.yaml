@@ -1,0 +1,12 @@
+status: DATASET_PREPARATION_ONLY
+model:
+  name: null
+  checkpoint: null
+  architecture: null
+  license: null
+data:
+  manifest: data/processed/training_manifest.csv
+  inventory: data/manifests/unified_corpus.csv
+  excluded_source: mamadou_french_translation
+  independent_test_source: mauriai_speech_test_v1
+  source_splits_preserved: true

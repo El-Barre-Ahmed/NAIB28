@@ -1,0 +1,13 @@
+numpy
+pandas
+pyarrow
+soundfile
+tqdm
+matplotlib
+jupyter
+nbformat
+nbclient
+nbconvert
+PyYAML
+streamlit
+pytest

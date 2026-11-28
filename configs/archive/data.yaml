@@ -1,0 +1,19 @@
+paths:
+  raw: data/raw
+  interim: data/interim
+  processed: data/processed
+  manifests: data/manifests
+  training_manifest: data/manifests/training_manifest.csv
+
+audio:
+  target_sample_rate: 16000
+  target_channels: 1
+  target_format: flac
+
+splits:
+  train: 0.90
+  validation: 0.05
+  test: 0.05
+  seed: 42
+  prevent_speaker_leakage: true
+  unknown_speaker_strategy: stratified_random

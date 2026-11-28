@@ -1,0 +1,13 @@
+status: NOT_RUN
+no_model_message: "No trained TTS model is currently available."
+automatic_metrics:
+  cer: true
+  wer: true
+  duration: true
+  sample_rate: true
+human_evaluation:
+  listening_test: true
+  pronunciation_assessment: true
+  intelligibility: true
+  naturalness: true
+  speaker_consistency: true
