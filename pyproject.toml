@@ -9,19 +9,6 @@ description = "Hassaniya Arabic speech corpus engineering and TTS research"
 readme = "README.md"
 requires-python = ">=3.12"
 
-[project.scripts]
-naib-build-samples = "naib.cli.build_samples:main"
-naib-inspect-audio = "naib.cli.inspect_audio:main"
-naib-validate-transcripts = "naib.cli.validate_transcripts:main"
-naib-detect-duplicates = "naib.cli.detect_duplicates:main"
-naib-prepare-corpus = "naib.cli.prepare_corpus:main"
-naib-discover-datasets = "naib.cli.discover_datasets:main"
-naib-download-data = "naib.cli.download_data:main"
-naib-build-manifests = "naib.cli.build_manifests:main"
-naib-validate-corpus = "naib.cli.final_validate:main"
-naib-build-notebooks = "naib.cli.build_notebooks:main"
-naib-evaluate-audio = "naib.cli.evaluate_generated_audio:main"
-
 [tool.setuptools.packages.find]
 where = ["src"]
 
